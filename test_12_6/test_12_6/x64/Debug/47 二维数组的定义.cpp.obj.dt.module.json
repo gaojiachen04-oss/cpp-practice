@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\47 二维数组的定义.obj",
+            "outputs": [
+                "x64\\Debug\\47 二维数组的定义.cpp.obj.dt.module.json",
+                "x64\\Debug\\47 二维数组的定义.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

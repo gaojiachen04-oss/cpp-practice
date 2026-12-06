@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\45 练习--数组元素逆置.obj",
+            "outputs": [
+                "x64\\Debug\\45 练习--数组元素逆置.cpp.obj.dt.module.json",
+                "x64\\Debug\\45 练习--数组元素逆置.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

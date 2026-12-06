@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\40 跳转语句_2 continue语句.obj",
+            "outputs": [
+                "x64\\Debug\\40 跳转语句_2 continue语句.cpp.obj.dt.module.json",
+                "x64\\Debug\\40 跳转语句_2 continue语句.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

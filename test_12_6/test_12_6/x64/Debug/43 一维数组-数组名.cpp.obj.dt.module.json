@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\43 一维数组-数组名.obj",
+            "outputs": [
+                "x64\\Debug\\43 一维数组-数组名.cpp.obj.dt.module.json",
+                "x64\\Debug\\43 一维数组-数组名.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

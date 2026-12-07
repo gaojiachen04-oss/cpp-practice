@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\swap.obj",
+            "outputs": [
+                "x64\\Debug\\swap.h_B4504E4653FDE0F8.ifc.dt.module.json",
+                "x64\\Debug\\swap.h_B4504E4653FDE0F8.ifc.dt.d.json",
+                "x64\\Debug\\swap.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\42428\\Desktop\\cpp-practice-gitee\\cpp-practice\\test_12_7\\test_12_7\\swap.h",
+                    "source-path": "c:\\users\\42428\\desktop\\cpp-practice-gitee\\cpp-practice\\test_12_7\\test_12_7\\swap.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

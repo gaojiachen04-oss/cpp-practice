@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\42428\\Desktop\\cpp-practice-gitee\\cpp-practice\\test_12_7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB446005-5399-4FBA-96E5-357B84E8CEB1}|test_12_7\\test_12_7.vcxproj|C:\\Users\\42428\\Desktop\\cpp-practice-gitee\\cpp-practice\\test_12_7\\test_12_7\\70 \u7ED3\u6784\u4F53\u6848\u4F8B1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CB446005-5399-4FBA-96E5-357B84E8CEB1}|test_12_7\\test_12_7.vcxproj|solutionrelative:test_12_7\\70 \u7ED3\u6784\u4F53\u6848\u4F8B1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB446005-5399-4FBA-96E5-357B84E8CEB1}|test_12_7\\test_12_7.vcxproj|C:\\Users\\42428\\Desktop\\cpp-practice-gitee\\cpp-practice\\test_12_7\\test_12_7\\71 \u7ED3\u6784\u4F53\u6848\u4F8B2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CB446005-5399-4FBA-96E5-357B84E8CEB1}|test_12_7\\test_12_7.vcxproj|solutionrelative:test_12_7\\71 \u7ED3\u6784\u4F53\u6848\u4F8B2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "70 \u7ED3\u6784\u4F53\u6848\u4F8B1.cpp",
+              "DocumentMoniker": "C:\\Users\\42428\\Desktop\\cpp-practice-gitee\\cpp-practice\\test_12_7\\test_12_7\\70 \u7ED3\u6784\u4F53\u6848\u4F8B1.cpp",
+              "RelativeDocumentMoniker": "test_12_7\\70 \u7ED3\u6784\u4F53\u6848\u4F8B1.cpp",
+              "ToolTip": "C:\\Users\\42428\\Desktop\\cpp-practice-gitee\\cpp-practice\\test_12_7\\test_12_7\\70 \u7ED3\u6784\u4F53\u6848\u4F8B1.cpp",
+              "RelativeToolTip": "test_12_7\\70 \u7ED3\u6784\u4F53\u6848\u4F8B1.cpp",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T14:15:50.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "71 \u7ED3\u6784\u4F53\u6848\u4F8B2.cpp",
+              "DocumentMoniker": "C:\\Users\\42428\\Desktop\\cpp-practice-gitee\\cpp-practice\\test_12_7\\test_12_7\\71 \u7ED3\u6784\u4F53\u6848\u4F8B2.cpp",
+              "RelativeDocumentMoniker": "test_12_7\\71 \u7ED3\u6784\u4F53\u6848\u4F8B2.cpp",
+              "ToolTip": "C:\\Users\\42428\\Desktop\\cpp-practice-gitee\\cpp-practice\\test_12_7\\test_12_7\\71 \u7ED3\u6784\u4F53\u6848\u4F8B2.cpp",
+              "RelativeToolTip": "test_12_7\\71 \u7ED3\u6784\u4F53\u6848\u4F8B2.cpp",
+              "ViewState": "AgIAABkAAAAAAAAAAAAswDIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-07T14:01:07.661Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

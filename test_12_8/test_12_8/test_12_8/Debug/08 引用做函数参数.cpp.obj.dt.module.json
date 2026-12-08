@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "test_12_8\\Debug\\08 引用做函数参数.obj",
+            "outputs": [
+                "test_12_8\\Debug\\08 引用做函数参数.cpp.obj.dt.module.json",
+                "test_12_8\\Debug\\08 引用做函数参数.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

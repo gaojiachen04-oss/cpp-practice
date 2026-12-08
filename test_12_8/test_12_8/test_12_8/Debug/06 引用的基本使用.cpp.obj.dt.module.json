@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "test_12_8\\Debug\\06 引用的基本使用.obj",
+            "outputs": [
+                "test_12_8\\Debug\\06 引用的基本使用.cpp.obj.dt.module.json",
+                "test_12_8\\Debug\\06 引用的基本使用.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

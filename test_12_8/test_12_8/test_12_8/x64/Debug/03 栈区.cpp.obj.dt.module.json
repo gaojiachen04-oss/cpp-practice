@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "test_12_8\\x64\\Debug\\03 栈区.obj",
+            "outputs": [
+                "test_12_8\\x64\\Debug\\03 栈区.cpp.obj.dt.module.json",
+                "test_12_8\\x64\\Debug\\03 栈区.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

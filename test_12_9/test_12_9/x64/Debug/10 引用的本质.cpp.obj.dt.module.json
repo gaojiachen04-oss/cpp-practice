@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\10 引用的本质.obj",
+            "outputs": [
+                "x64\\Debug\\10 引用的本质.cpp.obj.dt.module.json",
+                "x64\\Debug\\10 引用的本质.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
